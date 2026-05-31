@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK 2</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <h1>My Learning Website</h1>
+        <p>HTML • CSS • JavaScript</p>
+
+    </header>
+
+    <!-- Intro Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h2>Learn Web Development Basics</h2>
+
+            <p>
+                This webpage demonstrates HTML, CSS,
+                JavaScript, Contact Form Validation
+                and a To-Do List using responsive design.
+            </p>
+        </div>
+
+        <img src="images/code.jpg"
+             alt="Coding"
+             class="hero-image">
+
+    </section>
+
+    <!-- Grid Layout -->
+    <section class="grid-container">
+
+        <div class="box">
+            <h3>HTML</h3>
+            <p>HTML is used to structure webpages.</p>
+        </div>
+
+        <div class="box">
+            <h3>CSS</h3>
+            <p>CSS is used to style webpages.</p>
+        </div>
+
+        <div class="box">
+            <h3>JavaScript</h3>
+            <p>JavaScript makes webpages interactive.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact + Todo -->
+    <section class="main-section">
+
+        <!-- Contact Form -->
+        <div class="card">
+
+            <img src="images/contact.jpg"
+                 alt="Contact"
+                 class="section-image">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Name"
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Email"
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter Phone Number"
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message"
+                ></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- To Do List -->
+        <div class="card">
+
+            <img src="images/todolist.jpg"
+                 alt="Todo"
+                 class="section-image">
+
+            <h2>To-Do List</h2>
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter Task"
+                >
+
+                <button onclick="addTask()">
+                    Add Task
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
